@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/pyproject.toml
+!/src/
+!/src/torch_relay/
+!/src/torch_relay/*.py
+!/tests/
+!/tests/test_*.py
